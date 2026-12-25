@@ -1,5 +1,7 @@
 # Frontii: a public output of an agent workflow
 
+Update, December 26, 2026: Frontii stopped publishing on December 22, 2026. The [reader](https://trend.undefined-labs.dev) stays open as an archive. The text below is the original note and describes the project as it was in October.
+
 Checked October 16, 2026.
 
 The project collects AI source material into a cumulative Markdown wiki, then makes the material available through a public reader. The engineering question is how to keep new material connected to earlier work instead of producing isolated daily summaries.
