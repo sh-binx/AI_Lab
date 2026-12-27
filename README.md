@@ -9,7 +9,7 @@ Current engineering notes on AI agents, project memory, and workflow automation 
 Work on keeping project context available across agent sessions and checking the result of an automated action before marking it complete.
 
 - [Context loading: a measured snapshot](notes/agent-context.md)
-- [Agent harness case study](https://undefined-labs.dev/process/agent-harness)
+- [How our AI agents work](https://undefined-labs.dev/en/process)
 
 ## Completed work
 
